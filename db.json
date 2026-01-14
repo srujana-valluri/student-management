@@ -1,0 +1,94 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Srujana",
+      "course": "Computer Science",
+      "year": 2
+    },
+    {
+        "id":2,
+        "name":"Anil",
+        "course":"Mechanical",
+        "year":3
+    },
+    {
+        "id":3,
+        "name":"Neha",
+        "course":"Electrical",
+        "year":1
+    },
+    {
+        "id":4,
+        "name":"Ravi",
+        "course":"Civil",
+        "year":4
+    },
+    {
+        "id":5,
+        "name":"Priya",
+        "course":"Electronics",
+        "year":2
+    },
+    {
+        "id":6,
+        "name":"Amit",
+        "course":"Information Technology",
+        "year":3
+    },
+    {
+        "id":7,
+        "name":"Sneha",
+        "course":"Chemical",
+        "year":1
+    },
+    {
+        "id":8,
+        "name":"Vikram",
+        "course":"Aerospace",
+        "year":4
+    },
+    {
+        "id":9,
+        "name":"Divya",
+        "course":"Biotechnology",
+        "year":2
+    },
+    {
+        "id":10,
+        "name":"Karan",
+        "course":"Environmental Science",
+        "year":3
+    },
+    {
+        "id":11,
+        "name":"Meera",
+        "course":"Architecture",
+        "year":1
+    },
+    {
+        "id":12,
+        "name":"Rishi",
+        "course":"Industrial Engineering",
+        "year":4
+    },
+    {
+        "id":13,
+        "name":"Tina",
+        "course":"Pharmaceutical Sciences",
+        "year":2
+    },
+    {
+        "id":14,
+        "name":"Arjun",
+        "course":"Nanotechnology",
+        "year":3
+    },
+    {
+        "id":15,
+        "name":"Lina",
+        "course":"Material Science",
+        "year":1
+    }
+  ]
+}

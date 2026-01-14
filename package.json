@@ -1,0 +1,13 @@
+{
+  "name": "student-management",
+  "version": "1.0.0",
+  "description": "CRUD using Express and JSON file",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
